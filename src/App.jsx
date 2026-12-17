@@ -64,7 +64,7 @@ export default function App() {
 
         <main className="main">
           <h1 className="coming-soon">Coming Soon!</h1>
-          <p className="subtitle">We're sorry for the inconvenience!</p>
+          <p className="subtitle">I'm working hard to fix this issue, thank you for your patience!</p>
         </main>
       </div>
     </>
